@@ -59,7 +59,6 @@ fun main() {
     check(part1(readInput("Day03_test1")) == 5)
     check(part1(readInput("Day03_test2")) == 30)
 
-    // Read the input from the `src/Day01.txt` file.
     val input = readInput("Day03")
     part1(input).println()
 
